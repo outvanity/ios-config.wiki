@@ -16,3 +16,10 @@ UnAuto_MDXY.mobileconfig           手动连接，有较大几率掉网
 无线网类型默认改为Legacy Hotspot
 
 Optimization.mobileconfig
+
+移除广告分析追踪；强制加密备份，注意记住密码；仅允许当前网站cookies，保护隐私。
+
+所有证书均可移除
+移除后设置还原
+未强制设置选项可自由调节
+
